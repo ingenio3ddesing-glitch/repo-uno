@@ -1,4 +1,4 @@
 def suma(*num):
     return sum(num)
 
-print(suma(1, 2, 3, 4, 5))
+print(suma(3, 6, 32, 25))
